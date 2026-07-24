@@ -6,33 +6,63 @@
 {{- $data := $res.Content | transform.Unmarshal -}}
 {{- $id := printf "gpxmap-%s-%d" (anchorize $src) .Ordinal -}}
 
-{{- /* Leaflet (local) chargé une seule fois par page */ -}}
-{{- if not (.Page.Store.Get "leafletLoaded") -}}
-  {{- .Page.Store.Set "leafletLoaded" true -}}
-  <link rel="stylesheet" href="{{ "leaflet/leaflet.css" | relURL }}">
-  <script src="{{ "leaflet/leaflet.js" | relURL }}"></script>
-  <style>
-    .gpxmap{height:420px;border-radius:8px;margin:1rem 0;z-index:0}
-    .gpxelev{width:100%;height:110px;margin:-0.5rem 0 1rem}
-    .gpxelev path{fill:rgba(56,132,255,.15);stroke:#3884ff;stroke-width:1.5}
-    .gpxelev text{font:11px sans-serif;fill:var(--secondary,#777)}
-  </style>
-{{- end -}}
+{{- /* Émis à chaque appel : Hugo rend le contenu plusieurs fois (résumés, sortie
+       JSON…) et un garde .Page.Store resterait positionné d'un rendu à l'autre,
+       faisant disparaître ces balises de la page finale. Leaflet est chargé une
+       seule fois côté navigateur, par le loader ci-dessous. */ -}}
+<style>
+  .gpxmap{height:420px;border-radius:8px;margin:1rem 0;z-index:0}
+  .gpxelev{width:100%;height:110px;margin:-0.5rem 0 1rem}
+  .gpxelev[hidden]{display:none}  /* sans ça le SVG masqué garde sa hauteur */
+  .gpxelev path{fill:rgba(56,132,255,.15);stroke:#3884ff;stroke-width:1.5}
+  .gpxelev text{font:11px sans-serif;fill:var(--secondary,#777)}
+</style>
 
 <div id="{{ $id }}" class="gpxmap"></div>
 <svg id="{{ $id }}-elev" class="gpxelev" preserveAspectRatio="none" hidden></svg>
 <script>
 (function(){
-  var D = {{ $data | jsonify }};
+  var D = {{ $data | jsonify | safeJS }};
+
+  // Charge Leaflet (vendu dans static/) à la demande, une seule fois par page
+  // quel que soit le nombre de cartes.
+  function withLeaflet(cb){
+    if (window.L) return cb();
+    if (!window.__leafletLoading){
+      window.__leafletLoading = new Promise(function(resolve){
+        var css = document.createElement("link");
+        css.rel = "stylesheet";
+        css.href = {{ "leaflet/leaflet.css" | relURL | jsonify | safeJS }};
+        document.head.appendChild(css);
+        var js = document.createElement("script");
+        js.src = {{ "leaflet/leaflet.js" | relURL | jsonify | safeJS }};
+        js.onload = resolve;
+        document.head.appendChild(js);
+      });
+    }
+    window.__leafletLoading.then(cb);
+  }
+
   function draw(){
-    if (typeof L === "undefined"){ return setTimeout(draw, 60); }
     var map = L.map("{{ $id }}", {scrollWheelZoom:false});
     L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
       maxZoom:19,
       attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
     }).addTo(map);
-    var line = L.polyline(D.coords, {color:"#e2231a", weight:4, opacity:.85}).addTo(map);
-    map.fitBounds(line.getBounds(), {padding:[20,20]});
+    // D.breaks (optionnel) : indices de début de chaque segment (étapes, demi-journées…).
+    // Sans lui, tout le tracé forme une seule polyligne rouge.
+    var PALETTE = ["#e2231a","#1f77b4","#2ca02c","#ff7f0e","#9467bd","#8c564b"];
+    var starts = (D.breaks && D.breaks.length) ? D.breaks : [0];
+    var group = L.featureGroup().addTo(map);
+    starts.forEach(function(from, i){
+      // +1 : on reprend au dernier point du segment précédent pour éviter un trou
+      var to = (i+1 < starts.length) ? starts[i+1]+1 : D.coords.length;
+      L.polyline(D.coords.slice(from, to), {
+        color: starts.length > 1 ? PALETTE[i % PALETTE.length] : "#e2231a",
+        weight:4, opacity:.85
+      }).addTo(group);
+    });
+    map.fitBounds(group.getBounds(), {padding:[20,20]});
     var a = D.coords[0], b = D.coords[D.coords.length-1];
     L.circleMarker(a, {radius:6, color:"#1a9641", fillOpacity:1}).addTo(map).bindPopup("Départ");
     L.circleMarker(b, {radius:6, color:"#111", fillOpacity:1}).addTo(map).bindPopup("Arrivée");
@@ -56,11 +86,14 @@
         '<text x="'+pad+'" y="14">'+Math.round(eMax)+' m</text>'+
         '<text x="'+pad+'" y="'+(H-4)+'">'+Math.round(eMin)+' m</text>'+
         '<text x="'+(W-pad)+'" y="'+(H-4)+'" text-anchor="end">'+(dMax/1000).toFixed(1)+' km</text>';
-      svg.hidden=false;
+      // removeAttribute et pas svg.hidden=false : `hidden` n'est pas une propriété
+      // de SVGElement (seulement de HTMLElement), l'attribut resterait dans le DOM.
+      svg.removeAttribute("hidden");
     }
   }
-  if (document.readyState!=="loading") draw();
-  else document.addEventListener("DOMContentLoaded", draw);
+  function start(){ withLeaflet(draw); }
+  if (document.readyState!=="loading") start();
+  else document.addEventListener("DOMContentLoaded", start);
 })();
 </script>
 {{- end -}}
