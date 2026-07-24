@@ -1,0 +1,66 @@
+baseURL = "https://gabriel.landais.org/"
+languageCode = "fr"
+defaultContentLanguage = "fr"
+title = "Blog'n tracks"
+theme = "PaperMod"
+enableRobotsTXT = true
+enableGitInfo = false
+summaryLength = 40
+
+[pagination]
+  pagerSize = 10
+
+# Reproduit à l'identique les permaliens WordPress : /AAAA/MM/slug/
+[permalinks]
+  posts = "/:year/:month/:slug/"
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true          # autorise les iframes Strava / HTML brut dans le Markdown
+  [markup.highlight]
+    noClasses = false
+
+# Flux RSS + sitemap générés automatiquement
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[params]
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = false
+  ShowToc = false
+  displayFullLangName = true
+  DateFormat = "2 January 2006"
+
+  [params.homeInfoParams]
+    Title = "Blog'n tracks"
+    Content = "Récits de voyages et de défis à vélo longue distance."
+
+  [params.assets]
+    disableHLJS = true
+
+# Menu principal (repris de l'ancien site)
+[menu]
+  [[menu.main]]
+    name = "Blog"
+    url = "/posts/"
+    weight = 10
+  [[menu.main]]
+    name = "À propos"
+    url = "/a-propos/"
+    weight = 20
+  [[menu.main]]
+    name = "Archives"
+    url = "/archives/"
+    weight = 30
+  [[menu.main]]
+    name = "Catégories"
+    url = "/categories/"
+    weight = 40
+  [[menu.main]]
+    name = "Tags"
+    url = "/tags/"
+    weight = 50

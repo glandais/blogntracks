@@ -1,0 +1,11 @@
+# Hugo
+/public/
+/resources/_gen/
+/.hugo_build.lock
+
+# Node (outil d'export)
+/node_modules/
+
+# Divers
+.DS_Store
+*.log

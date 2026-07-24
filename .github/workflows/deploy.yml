@@ -1,0 +1,51 @@
+name: Build & Deploy (Hugo → serveur nginx)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: {}
+
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    env:
+      HUGO_VERSION: "0.148.1"
+    steps:
+      - name: Checkout (avec sous-modules pour le thème)
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+          fetch-depth: 0
+
+      - name: Installer Hugo extended
+        uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: ${{ env.HUGO_VERSION }}
+          extended: true
+
+      - name: Build
+        run: hugo --minify --gc
+
+      # Déploiement rsync via SSH vers le serveur nginx.
+      # Secrets à définir dans Settings → Secrets and variables → Actions :
+      #   SSH_PRIVATE_KEY  clé privée de déploiement (dédiée, non-root)
+      #   SSH_HOST         ex. gabriel.landais.org
+      #   SSH_USER         ex. deploy
+      #   DEPLOY_PATH      ex. /var/www/blogntracks   (dossier dédié !)
+      - name: Configurer la clé SSH
+        run: |
+          mkdir -p ~/.ssh
+          echo "${{ secrets.SSH_PRIVATE_KEY }}" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          ssh-keyscan -H "${{ secrets.SSH_HOST }}" >> ~/.ssh/known_hosts 2>/dev/null
+
+      - name: Déployer (rsync --delete)
+        run: |
+          rsync -avz --delete --chmod=D755,F644 \
+            -e "ssh -i ~/.ssh/deploy_key" \
+            ./public/ \
+            "${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }}:${{ secrets.DEPLOY_PATH }}/"
