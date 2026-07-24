@@ -15,46 +15,46 @@ Pour chaque jour, un lien vers le post ainsi que les traces matin/après midi av
 
 Au total, environ 1350km et 19 000m de dénivelé positif, soit à peine plus de 5kWh pour les ascensions!
 
-## [Premier jour](http://gabriel.landais.org/2010/06/21/merci-le-vent/)
+## [Premier jour](/2010/06/merci-le-vent/)
 
 \[gpsies fileId=tgnyxihzkgbuscnz show=full\]
 
-## [Deuxième jour](http://gabriel.landais.org/2010/06/22/comme-un-gros-boulet/)
+## [Deuxième jour](/2010/06/comme-un-gros-boulet/)
 
 \[gpsies fileId=zptjhqwcgxjjleju&fileId=xpqujrtzvareiwlq show=full\]
 
-## [Troisième jour](http://gabriel.landais.org/2010/06/24/a-poil/)
+## [Troisième jour](/2010/06/a-poil/)
 
 \[gpsies fileId=twedibmxjorhfioq&fileId=ojxqokwsehurcanl show=full\]
 
-## [Cinquième jour](http://gabriel.landais.org/2010/06/25/changez-daltitude/)
+## [Cinquième jour](/2010/06/changez-daltitude/)
 
 \[gpsies fileId=nwnbrccwnrdgokal&fileId=heoihkicwzybesxx show=full\]
 
-## [Sixième jour](http://gabriel.landais.org/2010/06/27/escargot/)
+## [Sixième jour](/2010/06/escargot/)
 
 \[gpsies fileId=dtmrbtgzgfermkcf&fileId=sywdkrqtucqklzvm show=full\]
 
-## [Septième jour](http://gabriel.landais.org/2010/06/28/dure-journee/)
+## [Septième jour](/2010/06/dure-journee/)
 
 \[gpsies fileId=iumlwbyogoadgotn&fileId=rebejjqbtefooeyz show=full\]
 
-## [Huitième jour](http://gabriel.landais.org/2010/06/28/la-montagne-la-vraie/)
+## [Huitième jour](/2010/06/la-montagne-la-vraie/)
 
 \[gpsies fileId=losgnzfnnzqjjque&fileId=xfnoqikhmiyfnrci show=full\]
 
-## [Neuvième jour](http://gabriel.landais.org/2010/06/29/letape-du-tour-ou-pas/)
+## [Neuvième jour](/2010/06/letape-du-tour-ou-pas/)
 
 \[gpsies fileId=vaqervpybjgsgenb&fileId=wgakeonulqsqalmq show=full\]
 
-## [Dixième jour](http://gabriel.landais.org/2010/06/30/patte-de-cochon/)
+## [Dixième jour](/2010/06/patte-de-cochon/)
 
 \[gpsies fileId=daqwglubrgqzlahi&fileId=pssvotbuskweskvh show=full\]
 
-## [Onzième jour](http://gabriel.landais.org/2010/07/01/caliente/)
+## [Onzième jour](/2010/07/caliente/)
 
 \[gpsies fileId=lbvjryyegasdfjvk&fileId=bswtfbpinwghhxlv show=full\]
 
-## [Dernier jour](http://gabriel.landais.org/2010/07/02/retour-au-monde-reel/)
+## [Dernier jour](/2010/07/retour-au-monde-reel/)
 
 \[gpsies fileId=pwwftjykamlerfck show=full\]

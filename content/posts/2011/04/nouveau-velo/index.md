@@ -9,7 +9,7 @@ categories: ["BRM", "PBP2011"]
 summary: "J’ai acheté un premier vélo en décembre pensant pouvoir l’utiliser pour les brevets, j’ai eu quelques problèmes pour le faire repeindre et j’ai du utiliser mon Kona Honky Tonk pour les premières randonnées et le premier brevet de 200km, qualificatif pour Paris Brest Paris. Cela a été une expérience "
 wp_id: 364
 ---
-[![](./P1010406.jpg "Randonneuse")](http://gabriel.landais.org/wp-content/uploads/2011/04/P1010406.jpg)
+[![](./P1010406.jpg "Randonneuse")](./P1010406.jpg)
 
 J’ai acheté un premier vélo en décembre pensant pouvoir l’utiliser pour les brevets, j’ai eu quelques problèmes pour le faire repeindre et j’ai du utiliser mon Kona Honky Tonk pour les premières randonnées et le premier brevet de 200km, qualificatif pour Paris Brest Paris. Cela a été une expérience assez désagréable, ne pouvant rouler aussi vite que les autres dans les bosses…
 
@@ -19,23 +19,23 @@ Après avoir roulé quelques kilomètres avec, je me dis que ce serait un bon v�
 
 Tout d’abord j’ajoute une petite sacoche à l’avant, afin de mettre nourriture, papiers, téléphone et vêtements. J’ai un peu de mal à mettre mon support GPS, la pièce commandé pour le mettre au dessus de la potence n’est toujours pas arrivée au magasin. Je coupe un peu la guidoline et cale le support contre l’attache de la sacoche, pas top pour le moment…
 
-[![](./P1010409.jpg "Tableau de bord")](http://gabriel.landais.org/wp-content/uploads/2011/04/P1010409.jpg)
+[![](./P1010409.jpg "Tableau de bord")](./P1010409.jpg)
 
 Je conserve d’ailleurs le cintre et la potence, même si je trouve cette dernière comme la pièce la plus moche du vélo… La fourche droite en carbone n’est pas confortable, il faudra faire avec aussi…
 
-[![](./P1010414.jpg "Modèles")](http://gabriel.landais.org/wp-content/uploads/2011/04/P1010414.jpg)
+[![](./P1010414.jpg "Modèles")](./P1010414.jpg)
 
 Je change la roue avant par une roue commandée il y a quelques temps. Le poids est à peu près identique, sinon que j’ai désormais un moyeu dynamo! La résistance est très faible lumière éteinte, et la nuit au moins je vois en permanence!
 
-[![](./P1010407.jpg "Bright LED")](http://gabriel.landais.org/wp-content/uploads/2011/04/P1010407.jpg) [![](./P1010408.jpg "Moyeu dynamo")](http://gabriel.landais.org/wp-content/uploads/2011/04/P1010408.jpg)
+[![](./P1010407.jpg "Bright LED")](./P1010407.jpg) [![](./P1010408.jpg "Moyeu dynamo")](./P1010408.jpg)
 
 Je bidouille une lampe que j’avais que je croyais irrécupérable (fixation cassée), cela me semble assez solide pour quelques milliers de kilomètres! Je mets aussi des pneus avec un bon compromis poids/solidité, avec une large section de 25mm.
 
-[![](./P1010412.jpg "Boire, pédaler et réparer")](http://gabriel.landais.org/wp-content/uploads/2011/04/P1010412.jpg)
+[![](./P1010412.jpg "Boire, pédaler et réparer")](./P1010412.jpg)
 
 J’ai conservé les portes bidon d’origine, en plastique, euh en carbone pardon! Je monopolise un porte bidon pour mes outils, l’autre acceuillant un grand bidon.
 
-[![](./P1010411.jpg "Assise")](http://gabriel.landais.org/wp-content/uploads/2011/04/P1010411.jpg) [![](./P1010413.jpg "Cul de vélo")](http://gabriel.landais.org/wp-content/uploads/2011/04/P1010413.jpg)
+[![](./P1010411.jpg "Assise")](./P1010411.jpg) [![](./P1010413.jpg "Cul de vélo")](./P1010413.jpg)
 
 Lui ayant laissé la selle, j’ai monté une selle en cuir pas encore faite (la faite est sur le vélo en peinture…), elle est déjà confortable neuve, mais une fois adaptée à ma morphologie, c’est royal!
 

@@ -27,4 +27,4 @@ L’altitude est donné par les données de la NASA (SRTM), suffisante pour mes 
 
 J’envisage de publier ce programme dans le futur, il m’est indispensable pour dimensionner mes journées lors de tels voyages contraints dans le temps.
 
-[http://gabriel.landais.org/wp-content/uploads/2011/06/Corse.pdf](http://gabriel.landais.org/wp-content/uploads/2011/06/Corse.pdf)
+[Le profil de l’itinéraire (PDF)](./Corse.pdf)

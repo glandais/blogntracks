@@ -9,7 +9,7 @@ categories: ["Suisse2012"]
 summary: "Après une nuit un peu agitée, je prends enfin le départ. Je suis dans la cour de cet ancien monastère transformé en auberge de jeunesse, le jour se lève à peine. Le ciel est bas, la température pas bien élevée. J’allume mon GPS, me couvre juste comme il faut et je quitte Fribourg par les […]"
 wp_id: 577
 ---
-[![](./P1010455.jpg "Fribourg")](http://gabriel.landais.org/wp-content/uploads/2012/07/P1010455.jpg)
+[![](./P1010455.jpg "Fribourg")](./P1010455.jpg)
 
 Après une nuit un peu agitée, je prends enfin le départ. Je suis dans la cour de cet ancien monastère transformé en auberge de jeunesse, le jour se lève à peine. Le ciel est bas, la température pas bien élevée.
 
@@ -19,7 +19,7 @@ J’allume mon GPS, me couvre juste comme il faut et je quitte Fribourg par les 
 
 Je sais que les premiers kilomètres sont relativement plats. Une première belle montée me rappelle la relativité des dénivelés, plat en Suisse c’est vallonné par chez moi. Je roule depuis une demi heure en ce vendredi de weekend prolongé (lendemain du jeudi de l’Ascension), et je commence à chercher un endroit pour faire une petite pause. Je dépasse une petite boulangerie discrète, qui fait aussi café comme c’est assez courant en Suisse. Je n’hésite pas à faire demi tour même si je suis bien lancé, il ne faut pas rater ce genre d’opportunité quand on a envie d’un bon café! Je prends aussi des viennoiseries ou des pâtisseries, cela ne ressemble de toute façon à rien que je connais! Ce qui est sûr c’est que cela nourrit son homme… Ayant fait à peine 10km sur les plus de 200 prévus, je repars sans trop traîner.
 
-[![](./P1010457.jpg "La Gruyère")](http://gabriel.landais.org/wp-content/uploads/2012/07/P1010457.jpg) [![](./P1010459.jpg "P1010459")](http://gabriel.landais.org/wp-content/uploads/2012/07/P1010459.jpg)
+[![](./P1010457.jpg "La Gruyère")](./P1010457.jpg) [![](./P1010459.jpg "P1010459")](./P1010459.jpg)
 
 Je remonte la Gruyère vers le sud. La pluie a fait son apparition, je ne suis pas très motivé pour aller vite. Je me couvre bien et attends des meilleures sensations. Je passe devant le château de Gruyères, planté au milieu d’une plaine elle même au milieu des montagnes. La route devient moins passagère, et la vallée devient assez étroite pour que la route côtoie la voie ferré. Le train passe parfois au milieu de la route dans les villages, et les signaux automatiques sont quasi inexistants.
 
@@ -29,7 +29,7 @@ Me voici à Aigle, ville hébergeant l’Union Cycliste Internationale (UCI). Je
 
 {{< gpxmap src="gpx-track-2.json" >}}
 
-[![](./P1010461.jpg "P1010461")](http://gabriel.landais.org/wp-content/uploads/2012/07/P1010461.jpg) [![](./P1010472.jpg "P1010472")](http://gabriel.landais.org/wp-content/uploads/2012/07/P1010472.jpg)
+[![](./P1010461.jpg "P1010461")](./P1010461.jpg) [![](./P1010472.jpg "P1010472")](./P1010472.jpg)
 
 En partant je monte la petite coline me permettant d’éviter la grande route longeant le Rhône. Je redécouvre la beauté de cet endroit, après le lac Léman, cette gigantesque vallée à fond plat. Je croise encore une voie ferrée, en lacets à travers les vignes. Je redescends aussitôt sur Ollon, magnifique bourgade viticole du Valais. Je profite de la dernière portion un peu plane avant un moment.
 
@@ -37,7 +37,7 @@ Aussitôt le bourg passé, la route s’élève et monte à travers des champs, 
 
 50 minutes plus tard je suis en haut, col de la Croix, une belle montée avec 1300m de montée sur 18km en 1h40. La neige est encore bien présente à 1750m, le col a été ouvert officiellement la veille! Encore une fois je suis un peu déçu par le paysage, je dois plus sortir l’appareil photo pendant la montée! Cela est peut être du au fait que de nombreux cols routiers en Suisse sont assez récents (milieu du XXème) et que les moyens de l’époque permettaient déjà de faire des routes plus droites sans détours à travers la montagne comme j’ai pu le voir dans les Pyrénées.
 
-[![](./P1010475.jpg "P1010475")](http://gabriel.landais.org/wp-content/uploads/2012/07/P1010475.jpg) [![](./P1010477.jpg "P1010477")](http://gabriel.landais.org/wp-content/uploads/2012/07/P1010477.jpg) [![](./P1010476.jpg "P1010476")](http://gabriel.landais.org/wp-content/uploads/2012/07/P1010476.jpg) [![](./P1010479.jpg "P1010479")](http://gabriel.landais.org/wp-content/uploads/2012/07/P1010479.jpg)
+[![](./P1010475.jpg "P1010475")](./P1010475.jpg) [![](./P1010477.jpg "P1010477")](./P1010477.jpg) [![](./P1010476.jpg "P1010476")](./P1010476.jpg) [![](./P1010479.jpg "P1010479")](./P1010479.jpg)
 
 Après un rapide déjeuner/casse croûte, je redescend vers les Diablerets, station chic. Dans le bourg je pense prendre un raccourci, je me retrouve face à un mur à 20% sur 1km. Je monte une grande partie à pied, c’est très joli en tant que piéton aussi… Je retrouve enfin la grande route au bout d’un moment et commence mon troisième col de la journée. Il est assez court ce col du Pillon mais avec un pourcentage assez exigeant (9%). Il y a bien longtemps que j’ai oublié de mettre mon plateau de 42 dans les cols, 32 pignons sont bien suffisants pour moi surtout avec un petit 25 à l’arrière!
 
@@ -49,17 +49,17 @@ Il est 14h, je viens de faire 135km avec 2900m d’ascension. J’ai deux option
 
 Le col suivant ne figure pas sur la carte Michelin, mais fait partie d’un itinéraire cyclable suisse. C’est en toute confiance que je commence la montée. Et pour monter, cela monte fort. La route est magnifique, la largeur d’une voiture, une nature quasiment sauvage, des rivières bruyantes, et le beau temps qui me facilite la tâche. Je mets quand même souvent pied à terre dans la deuxième partie. Je n’ai plus la force d’affronter plusieurs kilomètres à 10% avec mon trop grand braquet sans faire de pause.
 
-[![](./P1010482.jpg "P1010482")](http://gabriel.landais.org/wp-content/uploads/2012/07/P1010482.jpg) [![](./P1010483.jpg "P1010483")](http://gabriel.landais.org/wp-content/uploads/2012/07/P1010483.jpg)
+[![](./P1010482.jpg "P1010482")](./P1010482.jpg) [![](./P1010483.jpg "P1010483")](./P1010483.jpg)
 
 Arrivé en haut je profite de la vue sur la vallée de Jaun. La descente est très difficile avec un fort pourcentage et les [grilles à bétail](http://en.wikipedia.org/wiki/Cattle_grid). Je constate dans le plat que je n’ai plus de jambe…
 
-[![](./P1010484.jpg "P1010484")](http://gabriel.landais.org/wp-content/uploads/2012/07/P1010484.jpg) [![](./P1010485.jpg "P1010485")](http://gabriel.landais.org/wp-content/uploads/2012/07/P1010485.jpg)
+[![](./P1010484.jpg "P1010484")](./P1010484.jpg) [![](./P1010485.jpg "P1010485")](./P1010485.jpg)
 
 Le col de Jaun est assez difficile au début, je tiens mentalement pour ne pas poser pied à terre même si mes jambes ne veulent plus avancer. Je profite de deux arrêts photos pour souffler un peu, et la pente devient moins forte. J’arrive en haut content d’avoir fait ce détour, il en valait la peine grâce à ses paysages.
 
 Il ne me reste alors plus que 40km quasiment plat. Je descend tranquillement la vallée, je résiste même à une barquette de frites qui m’attendait sur un parking. Je m’arrête quand même acheter une pâtisserie et une bouteille de Coca. Je la mange assis au milieu du parking, j’ai perdu toute fierté et je savoure la spécialité à pleines dents.
 
-[![](./P1010488.jpg "P1010488")](http://gabriel.landais.org/wp-content/uploads/2012/07/P1010488.jpg) [![](./P1010489.jpg "P1010489")](http://gabriel.landais.org/wp-content/uploads/2012/07/P1010489.jpg)
+[![](./P1010488.jpg "P1010488")](./P1010488.jpg) [![](./P1010489.jpg "P1010489")](./P1010489.jpg)
 
 Quand je rejoins la vallée principale, il me reste encore quelques kilomètres à faire avec quelques petites bosses. Et c’est avec un grand soulagement que j’arrive chez Tony et sa famille qui m’ont fait l’honneur de m’accueillir.
 

@@ -20,4 +20,4 @@ Je fais mes courses chez le boulanger/épicier/coiffeur, qui me dit que le campi
 Fin d’une de mes plus belles journée sur le velo, demain c’est un peu plus cool, et cette fois je me tiens à mon itineraire en gérant mon avance. Je suis à 3km de Marie Blanque, nickel pour m’echauffer!
 
 Sinon le titre c’est parce que le Tour fera une étape de mes journées d’hier et d’aujourd’hui!  
-[![image](./wpid-2010-06-29-19.42.49.jpg)](http://gabriel.landais.org/wp-content/uploads/2010/06/wpid-2010-06-29-19.42.491.jpg)
+[![image](./wpid-2010-06-29-19.42.49.jpg)](./wpid-2010-06-29-19.42.49.jpg)

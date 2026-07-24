@@ -9,13 +9,13 @@ categories: ["Pyrénées 2010"]
 summary: "Dans la perspective de réaliser ce genre de voyage, je me suis équipé fin 2008 d’un magnifique Kona Honky Tonk 2009. Attaché au VTT, et n’ayant pas un gros budget, j’ai craqué pour ce vélo, qui m’a servi dans un premier temps de vélotaf. Le cadre est assez basique, en acier cromo avec des soudures ["
 wp_id: 23
 ---
-[![](./P1010047.jpg "Kona Honky Tonk")](http://gabriel.landais.org/wp-content/uploads/2010/06/P1010047.jpg)
+[![](./P1010047.jpg "Kona Honky Tonk")](./P1010047.jpg)
 
 Dans la perspective de réaliser ce genre de voyage, je me suis équipé fin 2008 d’un magnifique Kona Honky Tonk 2009. Attaché au VTT, et n’ayant pas un gros budget, j’ai craqué pour ce vélo, qui m’a servi dans un premier temps de vélotaf.
 
 Le cadre est assez basique, en acier cromo avec des soudures bien visibles, la peinture a un côté retro qui ne me déplaît pas. D’ailleurs les gens s’étonnent que j’ai acheté ça il y a seulement quelques mois!
 
-[![](./P1010048.jpg "Kona Honky Tonk - transmission")](http://gabriel.landais.org/wp-content/uploads/2010/06/P1010048.jpg)
+[![](./P1010048.jpg "Kona Honky Tonk - transmission")](./P1010048.jpg)
 
 Côté transmission, j’adore les manettes de dérailleur au cadre Dura Ace. C’est retro mais efficace! J’ai mis mon groupe Ultegra triple (pédalier/dérailleurs) avant de casser le dérailleur arrière ce mois ci… Je l’ai remplacé pour le moment par un XTR qui trainait dans un carton, malheureusement sans roulette de réglage pour affiner le changement des vitesses. J’espère trouver une solution avant de partir! Les pédales sont des Shimano mixtes, qui permettent de rouler non clipsé d’un côté.
 

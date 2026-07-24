@@ -11,4 +11,4 @@ wp_id: 236
 ---
 Mais un peu glauque le repas…
 
-[![image](./wpid-2010-07-31-20.42.20_edit0.jpg)](http://gabriel.landais.org/wp-content/uploads/2010/07/wpid-2010-07-31-20.42.20_edit01.jpg)
+[![image](./wpid-2010-07-31-20.42.20_edit0.jpg)](./wpid-2010-07-31-20.42.20_edit0.jpg)

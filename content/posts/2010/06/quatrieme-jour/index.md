@@ -11,4 +11,4 @@ wp_id: 66
 ---
 Repos!  
 La mer, le soleil, l’apéro, tout ça!  
-[![image](./wpid-2010-06-24-12.01.41_edit0.jpg)](http://gabriel.landais.org/wp-content/uploads/2010/06/wpid-2010-06-24-12.01.41_edit01.jpg)
+[![image](./wpid-2010-06-24-12.01.41_edit0.jpg)](./wpid-2010-06-24-12.01.41_edit0.jpg)

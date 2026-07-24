@@ -15,4 +15,4 @@ Le vélo et les bagages sont empaquetés, ils semblent d’ailleurs aussi impati
 
 Ce moment avant de s’embarquer est si particulier, entre appréhension et envie, colère et plénitude, acuité et énervement. On se sent si vivant!
 
-[![](./IMG_20110818_084102.jpg "En attente")](http://gabriel.landais.org/wp-content/uploads/2011/08/IMG_20110818_084102.jpg)
+[![](./IMG_20110818_084102.jpg "En attente")](./IMG_20110818_084102.jpg)

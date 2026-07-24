@@ -9,7 +9,7 @@ categories: ["Non classé"]
 summary: "Contrairement à l’année dernière où je ne pouvais pas participer, j’ai voulu prendre ma revanche sur les 24H de Bonnac où j’ai pas vraiment été à la hauteur (même pas 200km!). La logistique commence à être bien rodée, je sais de quoi j’aurais besoin, sans remplir la voiture jusqu’au plafond. Je déci"
 wp_id: 303
 ---
-[![](./affiche24-2010-module.png "affiche24-2010-module")](http://gabriel.landais.org/wp-content/uploads/2010/08/affiche24-2010-module.png)Contrairement à l’année dernière où je ne pouvais pas participer, j’ai voulu prendre ma revanche sur les 24H de Bonnac où j’ai pas vraiment été à la hauteur (même pas 200km!).
+[![](./affiche24-2010-module.png "affiche24-2010-module")](./affiche24-2010-module.png)Contrairement à l’année dernière où je ne pouvais pas participer, j’ai voulu prendre ma revanche sur les 24H de Bonnac où j’ai pas vraiment été à la hauteur (même pas 200km!).
 
 La logistique commence à être bien rodée, je sais de quoi j’aurais besoin, sans remplir la voiture jusqu’au plafond. Je décide de ne pas prendre de tente, si vraiment j’ai envie de dormir, je me contenterais du fauteuil passager.
 
@@ -57,4 +57,4 @@ On rejoins le podium, on me demande si je vais réussir à monter dessus, c’es
 
 Je me fais conduire jusqu’à Rennes avec deux étapes, repas et douche. Je ne dors pas vraiment dans la voiture, je suis donc pressé de me coucher, il est 22h, une longue et belle journée viens de se terminer. Et comme je l’ai découvert à la radio dans la soirée, les souvenirs se gravent pendant notre sommeil, j’associerais peut être une future douleur physique à ces 24H qui ont vraiment été difficiles!
 
-[![](./IMG_6834.jpg "IMG_6834")](http://gabriel.landais.org/wp-content/uploads/2010/08/IMG_6834.jpg)
+[![](./IMG_6834.jpg "IMG_6834")](./IMG_6834.jpg)

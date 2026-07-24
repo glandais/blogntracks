@@ -13,4 +13,4 @@ Parti hier à 15h, nous voilà dans le Morvan ce soir.
 Encore 300 demain et 150 samedi.  
 Deux demis avant la douche et je suis bourré…
 
-[![image](./wpid-1280428015714.jpg)](http://gabriel.landais.org/wp-content/uploads/2010/07/wpid-12804280157141.jpg)
+[![image](./wpid-1280428015714.jpg)](./wpid-1280428015714.jpg)

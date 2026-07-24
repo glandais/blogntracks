@@ -11,4 +11,4 @@ wp_id: 148
 ---
 Et avant j’ai mangé son petit frère au pâté de campagne catalan…  
 Sinon il fait bon sur la place de Prades mais un peu trop chaud sur la route!  
-[![image](./wpid-2010-06-25-12.03.53.jpg)](http://gabriel.landais.org/wp-content/uploads/2010/06/wpid-2010-06-25-12.03.531.jpg)
+[![image](./wpid-2010-06-25-12.03.53.jpg)](./wpid-2010-06-25-12.03.53.jpg)
