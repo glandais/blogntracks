@@ -10,6 +10,8 @@ contenu en **Markdown versionné dans Git**, déployé sur le serveur nginx via
   (`content/posts/AAAA/MM/slug/index.md`) — permaliens **identiques** à WordPress.
 - ✅ **141 images** rapatriées localement à côté de chaque article.
 - ✅ Embeds **Strava** conservés (iframe en HTML brut).
+- ✅ **Cartes GPX** (14 articles, 35 tracés) reconverties en cartes **Leaflet** interactives
+  + profil d'altitude (voir plus bas).
 - ✅ Thème **PaperMod** (sous-module git), config, menu, RSS, sitemap, recherche.
 - ✅ Build vérifié : `hugo --minify` → 90 pages, les 60 URLs du sitemap WP répondent.
 - ✅ Workflow GitHub Actions + config nginx + redirections fournis.
@@ -80,20 +82,26 @@ sudo nginx -t && sudo systemctl reload nginx
 **Bascule en douceur** : garder WordPress accessible (sous-domaine `old.` ou port
 temporaire) le temps de valider, puis désactiver PHP/MySQL.
 
-## Point d'attention restant : les cartes GPX
+## Cartes GPX (traces GPS) — Leaflet
 
-**14 articles** utilisaient le plugin *WP GPX Maps* (traces GPS interactives). Les
-coordonnées sont **préservées** dans le Markdown (blocs `<script … wpgpxmaps …>`),
-mais le rendu dépendait du plugin WordPress et **ne s'affichera pas** tel quel en statique.
+Les **14 articles** qui utilisaient le plugin *WP GPX Maps* ont été reconvertis en
+cartes **Leaflet** autonomes (35 tracés au total). Pipeline :
 
-Options :
-1. **Shortcode Leaflet** (recommandé) — extraire les coordonnées et les afficher via
-   une carte Leaflet autonome. *(À implémenter — un shortcode `layouts/shortcodes/gpxmap.html`
-   + une passe de transformation dans `wp-export.mjs`.)*
-2. Remplacer chaque carte par une **image statique** de la trace.
-3. Lier vers l'activité **Strava** correspondante.
+1. `tools/gpx-to-shortcode.mjs` lit chaque bloc `<script … wpgpxmaps({…})>`, en extrait
+   les coordonnées (`mapData`), la distance (`graphDist`) et l'altitude (`graphEle`),
+   écrit une ressource `gpx-track-N.json` dans le bundle de l'article, et remplace le
+   script par `{{< gpxmap src="gpx-track-N.json" >}}`.
+2. Le shortcode `layouts/shortcodes/gpxmap.html` affiche une carte Leaflet (tuiles
+   OpenStreetMap) avec le tracé + marqueurs départ/arrivée, et un **profil d'altitude**
+   en SVG sous la carte.
 
-Articles concernés : `grep -rl wpgpxmaps content/posts`.
+**Leaflet est vendu en local** (`static/leaflet/`) → site 100 % autonome, aucune
+dépendance CDN. Seules les **tuiles cartographiques** sont chargées à l'affichage
+depuis `tile.openstreetmap.org` (comportement normal ; respecter la
+[usage policy](https://operations.osmfoundation.org/policies/tiles/), ou basculer
+sur un autre fournisseur de tuiles en modifiant l'URL dans le shortcode).
+
+Réexécutable après un nouvel export : `node tools/gpx-to-shortcode.mjs` (idempotent).
 
 ## Notes de migration
 
