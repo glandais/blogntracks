@@ -26,7 +26,7 @@ contenu en **Markdown versionné dans Git**, déployé sur le serveur nginx via
 │   └── archives.md
 ├── themes/PaperMod/                  # sous-module git
 ├── tools/wp-export.mjs               # convertisseur WordPress → Markdown
-├── deploy/nginx-blogntracks.conf     # vhost nginx statique + redirections
+├── deploy/gabriel.landais.org-static.conf  # vhost nginx statique + redirections (versionné)
 ├── .github/workflows/deploy.yml      # build Hugo + rsync vers le serveur
 └── hugo.toml
 ```
@@ -67,20 +67,25 @@ Une fois migré, on édite directement les `.md` — WordPress n'est plus la sou
 | `SSH_USER` | `deploy` | Utilisateur de déploiement |
 | `DEPLOY_PATH` | `/var/www/blogntracks` | Dossier cible **dédié** (⚠️ `rsync --delete`) |
 
-**Côté serveur** (une fois) :
+**Côté serveur** — déjà provisionné sur l'hôte `gabriel.landais.org` :
+
+- utilisateur `deploy` (login par clé), dossier cible `/var/www/blogntracks` (`deploy:deploy`),
+- clé de déploiement dans `/home/deploy/.ssh/authorized_keys`,
+- vhost statique installé dans `/etc/nginx/sites-available/gabriel.landais.org-static`
+  (copie versionnée : `deploy/gabriel.landais.org-static.conf`), réutilisant le certificat
+  Certbot existant. **Pas encore activé** — WordPress reste en production.
+
+Pour reprovisionner sur un autre hôte : créer l'utilisateur `deploy` + le dossier cible,
+installer sa clé publique, puis copier le vhost et `certbot --nginx -d gabriel.landais.org`.
+
+**Bascule** (WordPress conservé en secours) — les commandes exactes (activation + rollback)
+sont en commentaire en fin de `deploy/gabriel.landais.org-static.conf` :
 
 ```bash
-sudo useradd -m -s /bin/bash deploy
-sudo mkdir -p /var/www/blogntracks && sudo chown deploy: /var/www/blogntracks
-# ajouter la clé publique de déploiement dans /home/deploy/.ssh/authorized_keys
-sudo cp deploy/nginx-blogntracks.conf /etc/nginx/sites-available/blogntracks.conf
-sudo ln -s /etc/nginx/sites-available/blogntracks.conf /etc/nginx/sites-enabled/
+sudo rm /etc/nginx/sites-enabled/gabriel.landais.org
+sudo ln -s /etc/nginx/sites-available/gabriel.landais.org-static /etc/nginx/sites-enabled/
 sudo nginx -t && sudo systemctl reload nginx
-# HTTPS : sudo certbot --nginx -d gabriel.landais.org
 ```
-
-**Bascule en douceur** : garder WordPress accessible (sous-domaine `old.` ou port
-temporaire) le temps de valider, puis désactiver PHP/MySQL.
 
 ## Cartes GPX (traces GPS) — Leaflet
 

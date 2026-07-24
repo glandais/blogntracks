@@ -35,7 +35,8 @@ Après `git clone`, initialiser le thème : `git submodule update --init --recur
 - `layouts/shortcodes/gpxmap.html` — carte Leaflet + profil d'altitude pour les traces GPS.
 - `static/leaflet/` — Leaflet vendu en local (aucune dépendance CDN).
 - `tools/` — scripts de migration Node (`.mjs`, ESM).
-- `deploy/nginx-blogntracks.conf` — vhost nginx statique + redirections des anciennes URLs WP.
+- `deploy/gabriel.landais.org-static.conf` — vhost nginx statique + redirections (versionné ;
+  copie de celui installé dans `/etc/nginx/sites-available/`).
 - `.github/workflows/deploy.yml` — build Hugo + `rsync` SSH vers le serveur.
 - `hugo.toml` — config (permaliens, menu, pagination…).
 
